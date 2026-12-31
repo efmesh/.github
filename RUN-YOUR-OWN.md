@@ -68,7 +68,10 @@ your event if you like), the site on `draft/ef27`. Run each repo's tests once be
 ## 3. Change what makes it your festival
 
 Work through this list in order. **There is no single festival config file yet [not built]**: the festival
-identity is spread over the files below, and the order matters because the apps port setup's rules.
+identity is spread over the files below, and the order matters because the apps port setup's rules. The
+plan for one file, with every value and where it lives today, is deploy
+[`docs/FESTIVAL-CONFIG.md`](https://github.com/efmesh/deploy/blob/main/docs/FESTIVAL-CONFIG.md) (a good first
+contribution).
 
 | What | Change it in | Then |
 |---|---|---|
@@ -138,10 +141,10 @@ to do **[not built]**.
 
 ## 8. Festival days
 
-There is no single festival-day checklist yet **[not built]**; use deploy `docs/RUNBOOK.md`:
-section 9 (freeze: hold Docker, no reboots, certificate valid through the event), 12 (everyday commands),
-3 (add a camp), 5 (ban and unban), 7 (deletion requests), 8 (emergency wipe), and 2 (re-run the smoke test
-after any change). Stage busy levels are worked out on each phone from what its radio hears (app
+Work from deploy [`docs/FESTIVAL-DAY.md`](https://github.com/efmesh/deploy/blob/main/docs/FESTIVAL-DAY.md):
+the week before (freeze, certificate, date, pre-flight), arrival, gateways up, daily checks, monitoring, what
+to do when something happens, and the end-of-festival wipe. Each line points at the `docs/RUNBOOK.md` section
+with the detail. Stage busy levels are worked out on each phone from what its radio hears (app
 `spec/BUSY.md`); nothing extra is transmitted. The DM "busy" bot in setup `bot/` is **on hold** **[not built]**:
 answering on the mesh needs an on-site node with an internet link, and is not part of the 2027 plan.
 
