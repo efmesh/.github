@@ -1,0 +1,47 @@
+name: Bug
+description: Something in EF Mesh doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Security or privacy holes go to private reporting, not here** (SECURITY.md).
+        Please leave out real names, node ids, exact positions and message text.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options:
+        - Website (efmesh.com)
+        - Setup page (/setup)
+        - Flasher (/flash)
+        - Android app
+        - iPhone app
+        - EF firmware build
+        - Server (broker, ingest, Sonoran map)
+        - Something else / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: App version, phone and OS, radio model and firmware version, browser, as far as they apply.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove node ids, positions and anything personal first.

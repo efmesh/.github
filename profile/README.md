@@ -37,6 +37,11 @@ Everything is open source (GPL-3.0). Start with the piece you care about:
 
 Security or privacy problems: report them privately, see [SECURITY.md](https://github.com/efmesh/.github/blob/main/SECURITY.md). Everything else: open an issue or pull request.
 
+### Contribute, or run it at your festival
+
+- **[CONTRIBUTING.md](https://github.com/efmesh/.github/blob/main/CONTRIBUTING.md)**: dev setup per repo, tests to run before a pull request, the privacy rules every change keeps. Every repo has an `AGENTS.md` with its exact commands, for people and AI agents alike.
+- **[RUN-YOUR-OWN.md](https://github.com/efmesh/.github/blob/main/RUN-YOUR-OWN.md)**: the step-by-step playbook to copy EF Mesh for another festival, from forks to the after-festival wipe.
+
 ### Older community tools
 
 | Repo | What it's for |

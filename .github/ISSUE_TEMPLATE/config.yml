@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security or privacy problem (private)
+    url: https://github.com/efmesh/.github/blob/main/SECURITY.md
+    about: Please report privately, not in a public issue. On the repo, open the Security tab and choose "Report a vulnerability".
+  - name: The EF Mesh guide (efmesh.com)
+    url: https://efmesh.com
+    about: How to connect, hardware, settings and troubleshooting for festival-goers.
+  - name: Meshtastic itself (firmware, official apps)
+    url: https://github.com/meshtastic
+    about: Bugs in stock Meshtastic belong upstream.

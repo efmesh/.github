@@ -1,0 +1,27 @@
+name: Run EF Mesh at another festival
+description: Questions about copying the EF Mesh model for your own event
+labels: [adoption]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Great! Start with [RUN-YOUR-OWN.md](https://github.com/efmesh/.github/blob/main/RUN-YOUR-OWN.md).
+        EF Mesh is a community project, not affiliated with Electric Forest or Meshtastic; your event's own
+        name, map and artwork need its organisers' permission.
+  - type: input
+    id: event
+    attributes:
+      label: Event (optional) and region
+      description: The LoRa region matters (US 915, EU 868, ...). Rough size helps too.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: checkboxes
+    id: read
+    attributes:
+      label: Checked first
+      options:
+        - label: I read RUN-YOUR-OWN.md and the AGENTS.md of the repo my question is about.

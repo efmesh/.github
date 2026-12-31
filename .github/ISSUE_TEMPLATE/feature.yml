@@ -1,0 +1,30 @@
+name: Feature idea
+description: Suggest something new for the site, the apps, the setup page, the server or anything else
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve, and for whom?
+      description: For example "first-timers can't tell if their radio is set up", "camp leads need ...".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and airtime
+      description: The mesh is shared by thousands of radios, and the privacy page makes promises (CONTRIBUTING.md, section 5).
+      options:
+        - label: The idea needs no squad or private-message data on the server, no exact positions and no extra transmissions, or I explain below why it should.
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you like to build it?
+      options:
+        - Yes, I'd like to send a pull request
+        - Maybe, with some pointers
+        - No, just the idea
