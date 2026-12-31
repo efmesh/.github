@@ -4,7 +4,7 @@
 
 Sherwood Forest eats cell signal alive. So the community built its own network — out of tiny [Meshtastic](https://meshtastic.org/) radios that clip to your pack and pass messages crowd-to-crowd, phone-to-phone, hop-by-hop. No towers. No bars. No problem. From the far side of the Forest, your "where you at?" hops through the trees until it finds your people.
 
-Last year: **120+ nodes, 15,000+ messages, 4 days off-grid.** Lost friends found. Stages located. Sunrises shared. This is the radical-community spirit of Electric Forest, running on LoRa.
+In 2026: **120+ nodes, 15,000+ messages, 4 days off-grid.** Lost friends found. Stages located. Sunrises shared. This is the radical-community spirit of Electric Forest, running on LoRa.
 
 Start here 👉 **[efmesh.com](https://efmesh.com)** — the full community guide: how to connect, what hardware to buy, recommended radio settings, camp relay nodes, and troubleshooting.
 
@@ -12,7 +12,32 @@ Start here 👉 **[efmesh.com](https://efmesh.com)** — the full community guid
 
 ---
 
-## 🛠️ What's in here
+## 🛠️ EF Mesh 2027: how it fits together
+
+Everything is open source (GPL-3.0). Start with the piece you care about:
+
+| You want to… | Repo |
+|---|---|
+| Read the guide and privacy promises | **[site](https://github.com/efmesh/site)** (branch `draft/ef27` for 2027) |
+| Use the EF Mesh phone app | **[app-android](https://github.com/efmesh/app-android)**, **[app-ios](https://github.com/efmesh/app-ios)**, shared rules, map and test vectors in **[app](https://github.com/efmesh/app)** |
+| Set up a radio from the browser, check its settings, make squad QR codes | **[setup](https://github.com/efmesh/setup)** |
+| Flash the EF firmware build | **[flasher](https://github.com/efmesh/flasher)** (branch `ef27`), **[firmware](https://github.com/efmesh/firmware)** (branch `ef27`, every change listed in `efmesh/BUILD.md`) |
+| See what the server does with mesh data | **[broker](https://github.com/efmesh/broker)** (who may read and write what), **[ingest](https://github.com/efmesh/ingest)** (what is kept, coarsened and deleted), **[stack](https://github.com/efmesh/stack)**, **[deploy](https://github.com/efmesh/deploy)** (`docs/HANDOVER.md` is the map of all repos), **[pages](https://github.com/efmesh/pages)** |
+| Check why the defaults are what they are | **[sim](https://github.com/efmesh/sim)** (airtime and position simulations) |
+
+### What data goes where (short version)
+
+- **Your squad channel never leaves the mesh**, and private messages sent from the EF Mesh app travel on it. The server never stores message text from any channel, only hourly counts.
+- **Public channels** (MediumFast, forest-chat, Weather) are shared with the EF Mesh server through gateways, on by default, with an off switch in the app and setup page. Positions there are rough (a square about 90 x 65 m), never exact.
+- **The server** keeps no exact positions and no permanent radio IDs (they are replaced daily), and deletes raw data 30 days after the festival. Organisers see per-stage counts only, never fewer than 5 radios, never who.
+- **How busy a stage is** is worked out on your own phone from the radios it hears. Nothing is sent for it.
+- The full promises are on the privacy page; the code that keeps them is linked above. If you find a gap between the two, please tell us (below).
+
+### Found a problem?
+
+Security or privacy problems: report them privately, see [SECURITY.md](https://github.com/efmesh/.github/blob/main/SECURITY.md). Everything else: open an issue or pull request.
+
+### Older community tools
 
 | Repo | What it's for |
 |------|---------------|
